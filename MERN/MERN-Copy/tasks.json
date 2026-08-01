@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "shell",
+      "label": "Start Backend Server",
+      "command": "cd ${workspaceFolder}/backend && node server.js",
+      "problemMatcher": [],
+      "isBackground": true,
+      "group": "none"
+    },
+    {
+      "type": "shell",
+      "label": "Start Frontend Server",
+      "command": "cd ${workspaceFolder}/frontend && npx vite --host",
+      "problemMatcher": [],
+      "isBackground": true,
+      "group": "none"
+    }
+  ]
+}
